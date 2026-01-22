@@ -140,7 +140,7 @@
     "json5": "^2.2.3",
     "junit-xml": "^1.2.0",
     "lint-staged": "^10.5.4",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "memoizerific": "^1.11.3",
     "node-fetch": "^2.6.1",
     "node-gyp": "^9.3.1",
