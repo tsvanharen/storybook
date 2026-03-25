@@ -62,7 +62,7 @@
     "handlebars": "^4.7.7",
     "lazy-universal-dotenv": "^4.0.0",
     "node-fetch": "^2.0.0",
-    "picomatch": "^2.3.0",
+    "picomatch": "^2.3.2",
     "pkg-dir": "^5.0.0",
     "pretty-hrtime": "^1.0.3",
     "resolve-from": "^5.0.0",
