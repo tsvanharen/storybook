@@ -52,7 +52,7 @@
   },
   "dependencies": {
     "@storybook/blocks": "workspace:*",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "ts-dedent": "^2.0.0"
   },
   "devDependencies": {

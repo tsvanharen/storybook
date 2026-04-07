@@ -61,7 +61,7 @@
     "acorn-walk": "^7.2.0",
     "escodegen": "^2.1.0",
     "html-tags": "^3.1.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "prop-types": "^15.7.2",
     "react-element-to-jsx-string": "^15.0.0",
     "ts-dedent": "^2.0.0",
