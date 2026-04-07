@@ -52,7 +52,7 @@
     "@storybook/theming": "workspace:*",
     "@storybook/types": "workspace:*",
     "dequal": "^2.0.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "memoizerific": "^1.11.3",
     "store2": "^2.14.2",
     "telejson": "^7.2.0",
